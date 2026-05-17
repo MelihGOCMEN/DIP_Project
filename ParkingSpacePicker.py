@@ -1,8 +1,6 @@
 import cv2
 import pickle
 
-# Senin görsellerindeki park yeri oranlarına göre genişlik ve yükseklik
-# Kutular tam oturmazsa bu değerleri güncelleyebilirsin
 WIDTH, HEIGHT = 15, 20 
 
 try:
@@ -23,8 +21,7 @@ def mouse_click(events, x, y, flags, params):
     with open('CarParkPos', 'wb') as f:
         pickle.dump(pos_list, f)
 
-while True:
-    # Senin boş otopark görselin
+while True: 
     img = cv2.imread('parking_lot_empty.jpg') 
     
     for pos in pos_list:
