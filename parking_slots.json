@@ -1,0 +1,179 @@
+{
+  "slots": [
+    {
+      "id": 1,
+      "points": [
+        [
+          1500,
+          666
+        ],
+        [
+          1547,
+          685
+        ],
+        [
+          1530,
+          727
+        ],
+        [
+          1483,
+          708
+        ]
+      ],
+      "source": "opencv",
+      "created": null,
+      "last_seen": null,
+      "track_id": null
+    },
+    {
+      "id": 2,
+      "points": [
+        [
+          893,
+          772
+        ],
+        [
+          908,
+          772
+        ],
+        [
+          908,
+          792
+        ],
+        [
+          893,
+          792
+        ]
+      ],
+      "source": "manual",
+      "created": null,
+      "last_seen": null,
+      "track_id": null
+    },
+    {
+      "id": 3,
+      "points": [
+        [
+          892,
+          772
+        ],
+        [
+          907,
+          772
+        ],
+        [
+          907,
+          792
+        ],
+        [
+          892,
+          792
+        ]
+      ],
+      "source": "manual",
+      "created": null,
+      "last_seen": null,
+      "track_id": null
+    },
+    {
+      "id": 4,
+      "points": [
+        [
+          711,
+          1040
+        ],
+        [
+          726,
+          1040
+        ],
+        [
+          726,
+          1060
+        ],
+        [
+          711,
+          1060
+        ]
+      ],
+      "source": "manual",
+      "created": null,
+      "last_seen": null,
+      "track_id": null
+    },
+    {
+      "id": 5,
+      "points": [
+        [
+          508,
+          619
+        ],
+        [
+          523,
+          619
+        ],
+        [
+          523,
+          639
+        ],
+        [
+          508,
+          639
+        ]
+      ],
+      "source": "manual",
+      "created": null,
+      "last_seen": null,
+      "track_id": null
+    },
+    {
+      "id": 6,
+      "points": [
+        [
+          723,
+          613
+        ],
+        [
+          738,
+          613
+        ],
+        [
+          738,
+          633
+        ],
+        [
+          723,
+          633
+        ]
+      ],
+      "source": "manual",
+      "created": null,
+      "last_seen": null,
+      "track_id": null
+    },
+    {
+      "id": 7,
+      "points": [
+        [
+          723,
+          612
+        ],
+        [
+          738,
+          612
+        ],
+        [
+          738,
+          632
+        ],
+        [
+          723,
+          632
+        ]
+      ],
+      "source": "manual",
+      "created": null,
+      "last_seen": null,
+      "track_id": null
+    }
+  ]
+}
